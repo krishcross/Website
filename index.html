@@ -96,11 +96,12 @@
     background:var(--paper);
     border-bottom:1px solid var(--rule);
   }
-  .tabbar-inner{
+    .tabbar-inner{
     display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
     gap:4px;
-    overflow-x:auto;
-    scrollbar-width:none;
+    max-width:1200px;
   }
   .tabbar-inner::-webkit-scrollbar{display:none;}
   .tab-btn{
